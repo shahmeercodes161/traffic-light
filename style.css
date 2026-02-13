@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.sky{
+    position: absolute;
+    width: 100vw;
+    height: 500px;
+}
+
+.road{
+    position: relative;
+    top: 150px;
+    width: 100%;
+}
+
+.sun {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+
+.t-1{
+    position: absolute;
+    left: 1070px;
+    top: 100px;
+
+    z-index: 1;
+}
+.t-2{
+    position: absolute;
+    width: 200px;
+    left: 1070px;
+    top: 180px;
+    z-index: 1;
+}
+#car {   
+    position: absolute;
+    width: 1000px;
+    bottom: 22px;   
+    left: 100px;
+    z-index: 50;
+    animation: driveForever 10s linear infinite;
+
+}
+@keyframes driveForever {
+    from {
+        transform: translateX(10px); 
+    }
+    to {
+        transform: translateX(100vw); 
+    }
+}
+#carr{
+    width: 1000px;
+    position: relative;
+    z-index: 10;
+    right: 1000px;
+    bottom: 500px;
+    animation: driveForever 10s linear infinite;
+}
+
+
+
+
+button{
+    border-radius: 50%;
+padding: 10px;
+
+
+}
+.btn{
+    position: absolute;
+    top: 130px;     
+    left: 1138px;   
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 50;    
+}
+
+
+#moon{
+    display: none;
+}
